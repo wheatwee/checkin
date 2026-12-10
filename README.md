@@ -1,4 +1,4 @@
-# checkin
+# checkin 自用
 
 ## v2free配置参数
 
@@ -25,6 +25,4 @@
 注意：accounts.json 里带 _status/_detail 字段，脚本只用到 name+token，不影响。
 
 格式：
-```json
-{"accounts":[{"name":"鸵鸟","token":"<从 workbuddy-desktop.info 读取的 accessToken>"}]}
-```
+从https://github.com/FXmonkey/workbuddy_auto_checkin下载exe到电脑上，运行获取
